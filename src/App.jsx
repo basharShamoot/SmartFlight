@@ -14,9 +14,12 @@ export default function App() {
       </div>
       <Header />
       <main id="main" className="container">
+        <h1>Welcome to the Flight Booker</h1>
         <Home />
       </main>
       <Footer />
+
+    
     </>
   );
 }
